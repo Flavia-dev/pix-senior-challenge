@@ -71,6 +71,7 @@ json
 ]
 GET /pix/participants/:ispb
 Busca participante pelo ISPB.
+
 Exemplo de resposta (200):
 
 json
@@ -84,6 +85,8 @@ Exemplo de resposta (404):
 
 json
 { "error": "Participante não encontrado" }
+
+````
 🧱 Stack Utilizada
 Node.js  18
 
@@ -145,15 +148,15 @@ Swagger: garante documentação viva e testável.
 Docker: padroniza ambiente de execução e facilita entrega.
 
 🎯 Diferenciais Implementados
-✅ Cache com TTL.
+✅ Cache com TTL
 
-✅ Retry e timeout em chamadas externas.
+✅ Retry e timeout em chamadas externas
 
-✅ Logs estruturados com Pino.
+✅ Logs estruturados com Pino
 
-✅ Documentação Swagger.
+✅ Documentação Swagger
 
-✅ Testes unitários e de integração.
+✅ Testes unitários e de integração
 
 🧪 Testes
 Rodar os testes com:
