@@ -1,0 +1,950 @@
+Lista de participantes ativos do Pix
+ ;Nome Reduzido;ISPB;CNPJ;Tipo de Institui��o;Autorizada pelo BCB;Tipo de Participa��o no SPI;Tipo de Participa��o no Pix;Modalidade de Participa��o no Pix;Inicia��o de Transa��o de Pagamento;Facilitador de servi�o de Saque e Troco (FSS)
+1;6PAY IP;07322044;07.322.044/0001-87;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+2;7TRUST FINANCE IP S.A.;33930368;33.930.368/0001-08;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+3;99PAY IP S.A.;24313102;24.313.102/0001-25;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+4;A27 IP S/A;35534511;35.534.511/0001-78;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+5;A55 SCD S.A.;48756121;48.756.121/0001-94;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+6;ACCESSTAGE IP LTDA.;;46.410.407/0001-98;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+7;ACCREDITO SCD S.A.;37715993;37.715.993/0001-98;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+8;ACESSO SOLU��ES DE PAGAMENTO S.A. - INSTITUI��O DE PAGAMENTO;13140088;13.140.088/0001-99;Institui��o de Pagamento;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+9;ACG IP S.A.;10868663;10.868.663/0001-86;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+10;ADYEN DO BRASIL IP LTDA.;14796606;14.796.606/0001-90;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+11;AIBR IP LTDA.;32246162;32.246.162/0001-09;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+12;AL5 S.A. SCFI;27214112;27.214.112/0001-00;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+13;ALL IN CRED SCD S.A.;51414521;51.414.521/0001-26;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+14;APE POUPEX;00655522;00.655.522/0001-21;Associa��o de Poupan�a e Empr�stimo;Sim;Indireta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+15;APROMS NET IP LTDA.;37168145;37.168.145/0001-06;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+16;APTARE;16876258;16.876.258/0001-96;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+17;ARTTA SCD;42259084;42.259.084/0001-22;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+18;ASA SCFI S.A.;48703388;48.703.388/0001-13;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;Sim
+19;ASAAS IP S.A.;19540550;19.540.550/0001-21;Institui��o de Pagamento;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+20;ASTROPAY;34006497;34.006.497/0001-77;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+21;ATF SCD S.A.;44728700;44.728.700/0001-72;Sociedade de Cr�dito Direto;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+22;ATICCA SCD S.A.;44478623;44.478.623/0001-40;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+23;AURIX PAY IP;30015936;30.015.936/0001-57;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+24;AUTHPAY INSTITUICAO DE PAGAMENTOS LTDA;07398335;07.398.335/0001-59;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+25;AZIMUT BRASIL DTVM LTDA;18684408;18.684.408/0001-95;Sociedade Distribuidora de TVM;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+26;B3 IP LTDA;;47.825.528/0001-63;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+27;B91;33735811;33.735.811/0001-90;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+28;BANCO BARI S.A.;00556603;00.556.603/0001-74;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+29;BANCO BTG PACTUAL S.A.;30306294;30.306.294/0001-45;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+30;BANCO DIGIO;27098060;27.098.060/0001-45;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+31;BANCO GENIAL;45246410;45.246.410/0001-55;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+32;BANCO INBURSA;04866275;04.866.275/0001-63;Banco M�ltiplo;Sim;Direta;Facultativa;Liquidante Especial;N�o;N/A
+33;BANCO INTER;00416968;00.416.968/0001-01;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;Sim
+34;BANCO ORIGINAL;92894922;92.894.922/0001-08;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+35;BANCO PAN;59285411;59.285.411/0001-13;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+36;BANCO RANDON S.A.;11476673;11.476.673/0001-39;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+37;BANCO SEMEAR;00795423;00.795.423/0001-45;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;Sim
+38;BANCO SICOOB S.A.;02038232;02.038.232/0001-64;Banco M�ltiplo Cooperativo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;Sim
+39;BANCO TOP�ZIO S.A.;07679404;07.679.404/0001-00;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;Sim
+40;BANCO TRAVELEX S.A.;11703662;11.703.662/0001-44;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+41;BANKRY;28595756;28.595.756/0001-40;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+42;BANQI;30723871;30.723.871/0001-02;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+43;BANRISUL PAGAMENTOS IP;92934215;92.934.215/0001-06;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+44;BASS PAGO;37293930;37.293.930/0001-90;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+45;BCO ABC BRASIL S.A.;28195667;28.195.667/0001-06;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+46;BCO AFINZ S.A. - BM;04814563;04.814.563/0001-74;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;Sim
+47;BCO AGIBANK S.A.;10664513;10.664.513/0001-50;Banco Comercial;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+48;BCO ARBI S.A.;54403563;54.403.563/0001-50;Banco Comercial;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;Sim
+49;BCO B3 S.A.;00997185;00.997.185/0001-50;Banco Comercial;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+50;BCO BANESTES S.A.;28127603;28.127.603/0001-78;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;Sim
+51;BCO BMG S.A.;61186680;61.186.680/0001-74;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;N�o
+52;BCO BNP PARIBAS BRASIL S A;01522368;01.522.368/0001-82;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+53;BCO BRADESCO S.A.;60746948;60.746.948/0001-12;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;Sim
+54;BCO BRASILEIRO DE CR�DITO S.A.;01852137;01.852.137/0001-37;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+55;BCO BS2 S.A.;71027866;71.027.866/0001-34;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+56;BCO BV S.A.;01858774;01.858.774/0001-10;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+57;BCO C6 S.A.;31872495;31.872.495/0001-72;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+58;BCO CITIBANK S.A.;33479023;33.479.023/0001-80;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+59;BCO COOPERATIVO SICREDI S.A.;01181521;01.181.521/0001-55;Banco M�ltiplo Cooperativo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;Sim
+60;BCO CREFISA S.A.;61033106;61.033.106/0001-86;Banco Comercial;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+61;BCO CSF S.A.;08357240;08.357.240/0001-50;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+62;BCO DA AMAZONIA S.A.;04902979;04.902.979/0001-44;Banco Comercial;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+63;BCO DAYCOVAL S.A;62232889;62.232.889/0001-90;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+64;BCO DO BRASIL S.A.;00000000;00.000.000/0001-91;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;Sim
+65;BCO DO EST. DE SE S.A.;13009717;13.009.717/0001-46;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;Sim
+66;BCO DO EST. DO PA S.A.;04913711;04.913.711/0001-08;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+67;BCO DO ESTADO DO RS S.A.;92702067;92.702.067/0001-96;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;Sim
+68;BCO DO NORDESTE DO BRASIL S.A.;07237373;07.237.373/0001-20;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+69;BCO FIBRA S.A.;58616418;58.616.418/0001-08;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+70;BCO GUANABARA S.A.;31880826;31.880.826/0001-16;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+71;BCO HSBC S.A.;53518684;53.518.684/0001-84;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+72;BCO INDUSTRIAL DO BRASIL S.A.;31895683;31.895.683/0001-16;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+73;BCO J.P. MORGAN S.A.;33172537;33.172.537/0001-98;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+74;BCO KEB HANA DO BRASIL S.A.;02318507;02.318.507/0001-13;Banco Comercial;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+75;BCO LUSO BRASILEIRO S.A.;59118133;59.118.133/0001-00;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+76;BCO MERCANTIL DO BRASIL S.A.;17184037;17.184.037/0001-10;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;N�o
+77;BCO PAULISTA S.A.;61820817;61.820.817/0001-09;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+78;BCO PINE S.A.;62144175;62.144.175/0001-20;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+79;BCO RENDIMENTO S.A.;68900810;68.900.810/0001-38;Banco Comercial;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+80;BCO RIBEIRAO PRETO S.A.;00517645;00.517.645/0001-04;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+81;BCO SAFRA S.A.;58160789;58.160.789/0001-28;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;N�o
+82;BCO SANTANDER (BRASIL) S.A.;90400888;90.400.888/0001-42;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;Sim
+83;BCO SENFF S.A.;11970623;11.970.623/0001-03;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+84;BCO SOFISA S.A.;60889128;60.889.128/0001-80;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+85;BCO TRIANGULO S.A.;17351180;17.351.180/0001-59;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;Sim
+86;BCO VOTORANTIM S.A.;59588111;59.588.111/0001-03;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;N�o
+87;BCO VR S.A.;78626983;78.626.983/0001-63;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+88;BCO WESTERN UNION;13720915;13.720.915/0001-13;Banco Comercial;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+89;BCO XP S.A.;33264668;33.264.668/0001-03;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+90;BEES IP LTDA.;35523352;35.523.352/0001-06;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+91;BEETELLER IP LTDA.;32074986;32.074.986/0001-30;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+92;BELLUNO IP LTDA.;25238191;25.238.191/0001-55;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+93;BELVO IP;;43.215.815/0001-09;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+94;BIPA INSTITUICAO DE PAGAMENTO;40910463;40.910.463/0001-05;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+95;BITSO IP LTDA;35136120;35.136.120/0001-03;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+96;BIZ IP LTDA.;12481100;12.481.100/0001-66;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+97;BK IP S.A.;16814330;16.814.330/0001-50;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+98;BLU IP LTDA.;10506341;10.506.341/0001-97;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+99;BLU PAY;04838403;04.838.403/0001-65;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+100;BM PLENO S.A.;61024352;61.024.352/0001-71;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+101;BMP SCD S.A.;34337707;34.337.707/0001-00;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+102;BMP SCMEPP LTDA;11581339;11.581.339/0001-45;Sociedade de Cr�dito ao Microempreendedor;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+103;BMS SCD S.A.;17826860;17.826.860/0001-81;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+104;BNK DIGITAL SCD S.A.;45331622;45.331.622/0001-30;Sociedade de Cr�dito Direto;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+105;BNS CAPITAL PAGAMENTOS LTDA;40557732;40.557.732/0001-00;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+106;BOFA MERRILL LYNCH BM S.A.;62073200;62.073.200/0001-21;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+107;BONUSPAGO SCD S.A.;36586946;36.586.946/0001-29;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+108;BPY CCTVM S.A.;27842177;27.842.177/0001-91;Sociedade Corretora de TVM;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+109;BRASIL CARD IP LTDA;03130170;03.130.170/0001-89;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+110;BRASIL CASH IP S.A.;30507541;30.507.541/0001-71;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+111;BRB - BCO DE BRASILIA S.A.;00000208;00.000.208/0001-00;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;N�o
+112;BRCONDOS SCD S.A.;49933388;49.933.388/0001-72;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+113;BRINKS PAY IP LTDA.;09437293;09.437.293/0001-43;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+114;BRX BANK IP LTDA.;24722685;24.722.685/0001-48;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+115;BS2 PAYMENTS IP S.A.;20520298;20.520.298/0001-78;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+116;BSN;11491029;11.491.029/0001-30;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+117;C.C CREDIVERDE;25528753;25.528.753/0001-03;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+118;C6 CTVM LTDA.;32345784;32.345.784/0001-86;Sociedade Corretora de TVM;Sim;Indireta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+119;CAIXA ECONOMICA FEDERAL;00360305;00.360.305/0001-04;Caixa Econ�mica Federal;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;Sim
+120;CAPITAL CONSIG SCD S.A.;40083667;40.083.667/0001-10;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+121;CAPPTA IP S.A.;13966572;13.966.572/0001-71;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+122;CARTOS SCD S.A.;21332862;21.332.862/0001-91;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+123;CARTWAVE IP;33207641;33.207.641/0001-70;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+124;CARUANA SCFI;09313766;09.313.766/0001-09;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+125;CASA CREDITO S.A. SCM;05442029;05.442.029/0001-47;Sociedade de Cr�dito ao Microempreendedor;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+126;CC AGROCREDI LTDA;42873828;42.873.828/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+127;CC ALTO VALE DO ITAJA�;80959612;80.959.612/0001-45;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+128;CC ARACREDI LTDA.;00068987;00.068.987/0001-86;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+129;CC CAP UNICIDADES;03047549;03.047.549/0001-20;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+130;CC CARLOS CHAGAS;41753500;41.753.500/0001-81;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+131;CC CENTRO LESTE NORTE MARANHENSE - SICOOB CENTROLESTE;09403026;09.403.026/0001-55;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+132;CC CENTRO SUL MINEIRO;71238232;71.238.232/0001-20;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+133;CC COCRE;54401286;54.401.286/0001-46;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+134;CC CONTADORES, ADMINISTRADORES, ECONOMISTAS E CORRET SEGUROS;02217068;02.217.068/0001-52;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+135;CC COOPACREDI;65229254;65.229.254/0001-21;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+136;CC COOPCRED;53623781;53.623.781/0001-37;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+137;CC COOPLIVRE;49389307;49.389.307/0001-15;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+138;CC COPERSUL LTDA;18966739;18.966.739/0001-18;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+139;CC CREDCOOPER LTDA;19449602;19.449.602/0001-59;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+140;CC CREDIAGRO;00429890;00.429.890/0001-51;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+141;CC CREDIALP;25353939;25.353.939/0001-60;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+142;CC CREDIARA LTDA.;66398496;66.398.496/0001-01;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+143;CC CREDIBAM LTDA.;66259110;66.259.110/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+144;CC CREDIBELO LTDA. - SICOOB CREDIBELO;71237184;71.237.184/0001-56;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+145;CC CREDIBOM;21670187;21.670.187/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+146;CC CREDICAF LTDA;25395435;25.395.435/0001-03;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+147;CC CREDICAMPINA;01609345;01.609.345/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+148;CC CREDICAMPO LTDA;21661202;21.661.202/0001-54;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+149;CC CREDICARPA;23949522;23.949.522/0001-30;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+150;CC CREDICERIPA;00966246;00.966.246/0001-12;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+151;CC CREDICITRUS;54037916;54.037.916/0001-45;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+152;CC CREDICOCAPEC;67096909;67.096.909/0001-66;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+153;CC CREDICOPE;38588174;38.588.174/0001-90;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+154;CC CREDIESMERALDAS LTDA.;68512748;68.512.748/0001-07;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+155;CC CREDIFIEMG;07469260;07.469.260/0001-50;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+156;CC CREDIFOR LTDA;41931445;41.931.445/0001-72;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+157;CC CREDIGUA�U;67960229;67.960.229/0001-49;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+158;CC CREDILIVRE LTDA. - SICOOB CREDILIVRE;41697103;41.697.103/0001-30;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+159;CC CREDIMAC LTDA - SICOOB CREDIMAC;64480833;64.480.833/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+160;CC CREDIMATA;01152097;01.152.097/0001-10;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+161;CC CREDIMOTA;66788142;66.788.142/0001-73;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+162;CC CREDINACIONAL LTDA - SICOOB CREDINACIONAL;25420696;25.420.696/0001-36;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+163;CC CREDINOR;21866694;21.866.694/0001-14;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+164;CC CREDINORTE - SICOOB CREDINORTE;64276058;64.276.058/0001-45;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+165;CC CREDINOSSO;06324872;06.324.872/0001-91;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+166;CC CREDINTER;24048910;24.048.910/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+167;CC CREDIPIMENTA;42934794;42.934.794/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+168;CC CREDIRAMA;03412878;03.412.878/0001-22;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+169;CC CREDISETE LTDA;22753982;22.753.982/0001-25;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+170;CC CREDISG;03645752;03.645.752/0001-06;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+171;CC CREDISUDESTE LTDA;22656789;22.656.789/0001-76;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+172;CC CREDIUNA LTDA;64237530;64.237.530/0001-30;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+173;CC CREDIVAG;25404542;25.404.542/0001-50;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+174;CC CREDIVALE LTDA. - SICOOB CREDIVALE;25387655;25.387.655/0001-95;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+175;CC CREDIVAR;25798596;25.798.596/0001-48;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+176;CC CREDIVAZ LTDA;00803287;00.803.287/0001-98;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+177;CC CREDIVERTENTES;22724710;22.724.710/0001-05;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+178;CC CREDLIDER;05463934;05.463.934/0001-83;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+179;CC CREDPLUS;25536764;25.536.764/0001-27;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+180;CC DA FOZ DO RIO ITAJA� A�U;09512539;09.512.539/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+181;CC DE EMPRES�RIOS;04247370;04.247.370/0001-89;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+182;CC DE ITAPETININGA - SICOOB CRED-ACI;08844074;08.844.074/0001-16;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+183;CC DISTRITO FEDERAL E ENTORNO;01187961;01.187.961/0001-10;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+184;CC DO NORTE CATARINENSE;03461243;03.461.243/0001-15;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+185;CC DO NORTE CATARINENSE E SUL PARANAENSE;81011686;81.011.686/0001-18;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+186;CC DO PLANALTO SUL;03033469;03.033.469/0001-15;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+187;CC DO VALE EUROPEU - SICOOB EURO VALE;82133182;82.133.182/0001-33;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+188;CC EMP DA CIA INDUSTRIAL CATAGUASES E BAUMINAS LTDA.;19495266;19.495.266/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+189;CC EMPRES�RIOS DE MANAUS;10808037;10.808.037/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+190;CC GUARANICREDI;26014175;26.014.175/0001-41;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+191;CC INTEGRADO - SICOOB INTEGRADO;07122321;07.122.321/0001-08;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+192;CC INTEGRANTES MIN PUBL E PODER JUDIC AP E CE E CCLA PA;84156470;84.156.470/0001-39;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+193;CC INV DE ROND�NIA - SICOOB CREDJURD;04751713;04.751.713/0001-48;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+194;CC INVESTIMENTO LIVRE ADMISS�O DO OESTE DE ROND�NIA;05597773;05.597.773/0001-10;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+195;CC INVESTIMENTO SICOOB CENTRO;08044854;08.044.854/0001-81;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+196;CC LAR CREDI;39343350;39.343.350/0001-96;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+197;CC LITOR�NEA;85291086;85.291.086/0001-01;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+198;CC MECUNP;20833992;20.833.992/0001-45;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+199;CC MERCADO IMOBILI�RIO - SICOOB IMOB.VC;14913919;14.913.919/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+200;CC MONTECREDI LTDA.;71392047;71.392.047/0001-96;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+201;CC NO PIAU� - SICOOB PIAU�;05477038;05.477.038/0001-73;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+202;CC NOROESTE DE MINAS;86564051;86.564.051/0001-61;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+203;CC NOSSA SENHORA DO DESTERRO;03419786;03.419.786/0001-74;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+204;CC NOSSO - SICOOB NOSSO;59869560;59.869.560/0001-20;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+205;CC NOSSOCREDITO;22760839;22.760.839/0001-60;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+206;CC ORIGINAL - SICOOB ORIGINAL;81292278;81.292.278/0001-81;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+207;CC PODER JUD E MP MG;03519240;03.519.240/0001-95;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+208;CC REG. COLAR METROPOLITANO VALE DO A�O LTDA;17361536;17.361.536/0001-35;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+209;CC REGI�O CENTRAL MG;22749014;22.749.014/0001-45;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+210;CC REGI�O MERIDIONAL BRASIL;05392810;05.392.810/0001-54;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+211;CC SACRAMENTO;71154256;71.154.256/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+212;CC S�O FRANCISCO DE SALES LTDA.;01374196;01.374.196/0001-47;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+213;CC SERV FIN CTBA E REG;05097757;05.097.757/0001-69;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+214;CC SERV MIL POL CIVIL SEC ED;03269540;03.269.540/0001-63;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+215;CC SERV. MUN SANTO ANDR� SP - CECRESA;00512839;00.512.839/0001-09;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+216;CC SICOOB 3 COLINAS;04013172;04.013.172/0001-50;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+217;CC SICOOB ALIAN�A;06174009;06.174.009/0001-03;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+218;CC SICOOB CENTRAL BA;34148882;34.148.882/0001-59;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+219;CC SICOOB COOPEC LTDA.;32615247;32.615.247/0001-09;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+220;CC SICOOB COOPEMAR;04174720;04.174.720/0001-24;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+221;CC SICOOB COOPMIL;62673470;62.673.470/0001-73;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+222;CC SICOOB CREDCOOP;02528151;02.528.151/0001-42;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+223;CC SICOOB CREDICAPITAL;04529074;04.529.074/0001-70;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+224;CC SICOOB CREDICONQUISTA;02282165;02.282.165/0001-29;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+225;CC SICOOB CREDITIROS;42880617;42.880.617/0001-99;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+226;CC SICOOB CREDMETAL;03535065;03.535.065/0001-20;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+227;CC SICOOB CREDSEGURO LTDA.;02935307;02.935.307/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+228;CC SICOOB ENGECRED;04388688;04.388.688/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+229;CC SICOOB EXTREMO SUL LTDA.;02447120;02.447.120/0001-67;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+230;CC SICOOB HORIZONTE;07194313;07.194.313/0001-77;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+231;CC SICOOB INOVA;04321309;04.321.309/0001-34;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+232;CC SICOOB IP�;24610065;24.610.065/0001-17;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+233;CC SICOOB ITAPAGIPE;71506513;71.506.513/0001-17;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+234;CC SICOOB METROPOLITANO;03459850;03.459.850/0001-40;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+235;CC SICOOB NORTE SUL;02876918;02.876.918/0001-24;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+236;CC SICOOB OURO VERDE;05582619;05.582.619/0001-75;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+237;CC SICOOB SERT�O;02057584;02.057.584/0001-67;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+238;CC SICOOB VALE SUL;02466552;02.466.552/0001-15;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+239;CC UNI�O CENTRO OESTE LTDA;26178111;26.178.111/0001-86;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+240;CC UNI�O DO CENTRO OESTE DE MINAS;65239402;65.239.402/0001-99;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+241;CC UNICRED CENTRO-SUL LTDA - UNICRED CENTRO-SUL;00075847;00.075.847/0001-35;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+242;CC UNICRED COOMARCA;04355489;04.355.489/0001-75;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+243;CC UNICRED DESBRAVADORA LTDA - UNICRED DESBRAVADORA;01039011;01.039.011/0001-48;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+244;CC UNICRED EVOLU��O LTDA.;01727929;01.727.929/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+245;CC UNICRED UNI�O LTDA - UNICRED UNI�O;74114042;74.114.042/0001-90;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+246;CC UNICRED VALOR CAPITAL LTDA - UNICRED VALOR CAPITAL;74064502;74.064.502/0001-12;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+247;CC VALE DO CANOAS;00707903;00.707.903/0001-07;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+248;CC VALE ITAJA� E ITAPOC�;02883398;02.883.398/0001-87;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+249;CCC DO ESP.SANTO - SICOOB ES;32428294;32.428.294/0001-43;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+250;CCC DO ESTADO DE S�O PAULO;63917579;63.917.579/0001-71;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+251;CCC DO NORTE DO BRASIL;03502131;03.502.131/0001-65;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+252;CCC DOS EST DE MT, MS E MUN DE CACOAL/RO;00106180;00.106.180/0001-90;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+253;CCC ESTADO MG - CECREMGE;00309024;00.309.024/0001-27;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+254;CCC ESTADO SP - CECRESP;62931522;62.931.522/0001-64;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+255;CCC MINAS GERAIS - CREDIMINAS;25683434;25.683.434/0001-64;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+256;CCC SICOOB CENTRAL SC/RS;80160260;80.160.260/0001-63;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+257;CCC UNICOOB-SICOOB CENTR UNIC;05036532;05.036.532/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+258;CCI UNIND�STRIA;53841911;53.841.911/0001-08;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+259;CCLA ALTO S�O FRANCISCO;41805003;41.805.003/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+260;CCLA AN�POLIS E REGI�O;33615055;33.615.055/0001-65;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+261;CCLA ARCOS;71230338;71.230.338/0001-88;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+262;CCLA BOA ESPERAN�A;00869687;00.869.687/0001-04;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+263;CCLA CAMPOS GERAIS E CAMPO DO;71146450;71.146.450/0001-35;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+264;CCLA CARMO DO RIO CLARO;25743311;25.743.311/0001-71;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+265;CCLA CENTRO BRASILEIRA LTDA.;37395399;37.395.399/0001-67;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+266;CCLA CENTRO NORDESTE - SICOOB CENTRO NORDESTE;03102185;03.102.185/0001-33;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+267;CCLA CENTRO NORDESTE MINEIRO;02173447;02.173.447/0001-98;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+268;CCLA CENTRO NORTE MT/MS;03326437;03.326.437/0001-08;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+269;CCLA CENTRO OESTE LTDA.;07502031;07.502.031/0001-90;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+270;CCLA CENTRO-SUL GOIANO;33579731;33.579.731/0001-92;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+271;CCLA CERES E RIALMA LTDA;09576849;09.576.849/0001-82;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+272;CCLA CIRCUITO CAMPOS VERTENTES;02232383;02.232.383/0001-59;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+273;CCLA CIRCUITO DAS �GUAS;03941182;03.941.182/0001-93;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+274;CCLA CREDIEMBRAPA;02338666;02.338.666/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+275;CCLA CREDISIS JICRED;02309070;02.309.070/0001-51;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+276;CCLA CREDSAOPAULO;02197569;02.197.569/0001-14;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+277;CCLA DA GRANDE GOI�NIA LTDA.;10209619;10.209.619/0001-64;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+278;CCLA DA PARA�BA - SICOOB PARA�BA;11907520;11.907.520/0001-07;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+279;CCLA DA REGI�O CENTRAL DE ROND�NIA;02144899;02.144.899/0001-41;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+280;CCLA DA REGI�O DE  PAR� DE MINAS;25387713;25.387.713/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+281;CCLA DA REGI�O DE FRUTAL;71419600;71.419.600/0001-37;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+282;CCLA DA REGI�O METROPOLITANA DE GOI�NIA LTDA.;07599206;07.599.206/0001-29;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+283;CCLA DE ARARAQUARA E REGI�O;53236808;53.236.808/0001-39;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+284;CCLA DE BH E CIDADES POLO DE MG;01760242;01.760.242/0001-46;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+285;CCLA DE DORES DO INDAIA;02254376;02.254.376/0001-58;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+286;CCLA DE ITAJUB� - SICOOB SUDESTE MAIS;04079285;04.079.285/0001-59;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+287;CCLA DE ITA�NA E REGI�O LTDA;66463407;66.463.407/0001-63;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+288;CCLA DE PALMEIRAS E REGI�O;37631058;37.631.058/0001-43;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+289;CCLA DE PERNAMBUCO - SICOOB PERNAMBUCO;03732359;03.732.359/0001-41;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+290;CCLA DE PITANGUI E REGIAO LTDA;04181542;04.181.542/0001-69;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+291;CCLA DE POMPEU LTDA.;66262643;66.262.643/0001-11;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+292;CCLA DE RIO VERDE E REGI�O;09033698;09.033.698/0001-16;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+293;CCLA DO CENTRO SUL DE MS;10319386;10.319.386/0001-52;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+294;CCLA DO ESTADO DE S�O PAULO - SICOOB PAULISTA;10262276;10.262.276/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+295;CCLA DO ESTADO DO PAR� - SICOOB COOESA;83836114;83.836.114/0001-01;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+296;CCLA DO OESTE MARANHENSE - SICOOB OESTE MARANHENSE;09424988;09.424.988/0001-90;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+297;CCLA DO PLANALTO CATARINENSE;01389651;01.389.651/0001-88;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+298;CCLA DO PLANALTO SERRANO;01692448;01.692.448/0001-86;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+299;CCLA DO SUL CATARINENSE;03427097;03.427.097/0001-01;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+300;CCLA DO TOCANTINS;26960328;26.960.328/0001-43;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+301;CCLA DO VALE;86829827;86.829.827/0001-28;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+302;CCLA DO VALE DO CANOINHAS;78834975;78.834.975/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+303;CCLA E DOS ADV;02480577;02.480.577/0001-73;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+304;CCLA EMPREG DOS CORREIOS - SICOOB COOPERCORREIOS;03862898;03.862.898/0001-03;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+305;CCLA ITAPIRANGA;78483310;78.483.310/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+306;CCLA JATA� E REGI�O;10143499;10.143.499/0001-40;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+307;CCLA LAGOA DA PRATA;01739375;01.739.375/0001-30;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+308;CCLA LESTE E NORDESTE MINEIRO;01559914;01.559.914/0001-50;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+309;CCLA MARGEM ESQUERDA DO URUCUI;14046512;14.046.512/0001-01;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+310;CCLA MEIO OESTE CATARINENSE;80959638;80.959.638/0001-93;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+311;CCLA MONTES CLAROS;02031139;02.031.139/0001-28;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+312;CCLA NOROESTE DE MG CREDIPINHO;71154876;71.154.876/0001-30;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+313;CCLA NORTE DE MATO GROSSO - SICOOB NORTE MT;23623636;23.623.636/0001-95;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+314;CCLA NOVA SERRANA E REGI�O CO;01667766;01.667.766/0001-97;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+315;CCLA OESTE MINEIRO LTDA-SICOOB;71297899;71.297.899/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+316;CCLA PARA DE MINAS;01009908;01.009.908/0001-29;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+317;CCLA PEDRO LEOPOLDO;71441406;71.441.406/0001-58;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+318;CCLA PONTAL DO TRIANGULO;26178533;26.178.533/0001-51;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+319;CCLA PROD RURAIS TRI�NGULO;41669227;41.669.227/0001-01;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+320;CCLA PROF SA�DE UNICRED ALIAN�A;70937271;70.937.271/0001-53;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+321;CCLA REG LESTE BACIA RIO DOCE;05158093;05.158.093/0001-09;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+322;CCLA REG SUDESTE MG;42887133;42.887.133/0001-71;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+323;CCLA REG. CTR. E OESTE MINEIRO;01736516;01.736.516/0001-61;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+324;CCLA REGI�O GUAXUP�;01699652;01.699.652/0001-29;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+325;CCLA RUBIATABA REGIAO;73422792;73.422.792/0001-66;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+326;CCLA SANTA CRUZ PALMEIRAS;06910457;06.910.457/0001-10;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+327;CCLA SANTO ANTONIO DO MONTE;41707258;41.707.258/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+328;CCLA SEBASTIAO PARAISO;01657678;01.657.678/0001-04;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+329;CCLA SERV POD LEG MG - SICOOB COFAL;21797311;21.797.311/0001-01;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+330;CCLA SICOOB ARENITO PARAN� / S�O PAULO;07026923;07.026.923/0001-61;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+331;CCLA SICOOB COOCRELIVRE;53935029;53.935.029/0001-21;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+332;CCLA SICOOB COOPJUS;25363615;25.363.615/0001-03;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+333;CCLA SICOOB COPESITA;19875244;19.875.244/0001-46;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+334;CCLA SICOOB CREDIACIL;08795285;08.795.285/0001-06;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+335;CCLA SICOOB CREDICARU SC/RS;00694389;00.694.389/0001-12;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+336;CCLA SICOOB CREDIMEPI;01644264;01.644.264/0001-40;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+337;CCLA SICOOB CREDMISS�O LTDA.;01667352;01.667.352/0001-68;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+338;CCLA SICOOB UNI�O SUDESTE;07946216;07.946.216/0001-93;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+339;CCLA SICOOB UNIMAIS METROPOLITANA;00259231;00.259.231/0001-14;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+340;CCLA SICOOB VALCREDI SUL;02090126;02.090.126/0001-20;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+341;CCLA SUDOESTE GOIANO;24795049;24.795.049/0001-46;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+342;CCLA SUL CATARINENSE;81367880;81.367.880/0001-30;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+343;CCLA SUL MARANHENSE - SICOOB SUL MARANHENSE;26526166;26.526.166/0001-30;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+344;CCLA SUL MINAS-SICOOB CREDIVAS;01604998;01.604.998/0001-04;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+345;CCLA TRANSPORT RODOV VEICULOS;07789195;07.789.195/0001-40;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+346;CCLA TR�S FRONTEIRAS;04876393;04.876.393/0001-52;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+347;CCLA UNI�O CENTRO OESTE MINAS;01703620;01.703.620/0001-50;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+348;CCLA UNI�O DOS VALES DO PIRANGA E MATIP� LTDA.;01060307;01.060.307/0001-40;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+349;CCLA UNI�O E NEG�CIOS  - SICOOB INTEGRA��O;08742188;08.742.188/0001-55;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+350;CCLA URUBICI;02587492;02.587.492/0001-99;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+351;CCLA VALE DO A�O;19869338;19.869.338/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+352;CCLA VALE DO ARAGUAIA;24830879;24.830.879/0001-67;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+353;CCLA VALE DO PARANA�BA;24799033;24.799.033/0001-01;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+354;CCLA VALE DO PARANAPANEMA;01637949;01.637.949/0001-60;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+355;CCLA VALE DO RIO DO PEIXE;78865995;78.865.995/0001-40;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+356;CCLA VALE DO RIO GRANDE;25683475;25.683.475/0001-50;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+357;CCLA VALE DO VINHO;81016131;81.016.131/0001-69;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+358;CCLA VALE S�O PATRICIO LTDA;00968602;00.968.602/0001-37;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+359;CCLA ZONA DA MATA LTDA;02335109;02.335.109/0001-05;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+360;CCLAA AURIVERDE-SICOOB CREDIAL;78858107;78.858.107/0001-62;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+361;CCLAA ITAIPU SICOOB CREDITAIPU;81014060;81.014.060/0001-65;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+362;CCLAA NOVA TRENTO;02641969;02.641.969/0001-77;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+363;CCLAA OESTE CATARINENSE;78825023;78.825.023/0001-22;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+364;CCLAA SAO MIGUEL DO OESTE;81607046;81.607.046/0001-75;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+365;CCLAA SICOOB MAXICR�DITO;78825270;78.825.270/0001-29;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+366;CCM CORRET SEG EST SAO PAULO;08030602;08.030.602/0001-01;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+367;CCM DESP TR�NS SC E RS;04715685;04.715.685/0001-03;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+368;CCM DO ABC - COOPER 7;04414354;04.414.354/0001-33;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+369;CCM DO CEAR� - SICOOB CEAR�;03620772;03.620.772/0001-14;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+370;CCM DOS ADVOGADOS DE SC;05861932;05.861.932/0001-42;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+371;CCM EMPR MAGAZINE LUIZA;02093154;02.093.154/0001-09;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+372;CCM PROF SAUDE E LIVRE ADMISS�O TEOFILO OTONI LTDA;01709266;01.709.266/0001-70;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+373;CCM SERV FEDERAIS NA PARA�BA - SICOOB COOPERCRET;02275781;02.275.781/0001-52;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+374;CCM SERV MIN EDUC S�O PAULO;73092827;73.092.827/0001-46;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+375;CCM SERV MUN S JOAO BOA VISTA;74248949;74.248.949/0001-41;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+376;CCM SERV PUBLICOS - CREDI SP;03612679;03.612.679/0001-68;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+377;CCM SICOOB CREDIACISC;07669921;07.669.921/0001-90;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+378;CCMLA REGI�O ADMINISTRATIVA DE SOROCABA;10175348;10.175.348/0001-73;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+379;CCMS MUNICIPAIS DE BEBEDOURO;05969937;05.969.937/0001-93;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+380;CCPS E LA DO TRIANG MINEIRO E SUL DE MG LTDA;71432926;71.432.926/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+381;CCR COOPAVEL;76461557;76.461.557/0001-91;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+382;CCR DE ABELARDO LUZ;01073966;01.073.966/0001-11;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+383;CCR DE GUACUI;32422628;32.422.628/0001-71;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+384;CCR DE IBIAM;08240446;08.240.446/0001-03;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;Sim
+385;CCR DO AGRESTE ALAGOANO;08482873;08.482.873/0001-90;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+386;CCR FOR CANA CENTRO EST SP;53776852;53.776.852/0001-31;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+387;CCR IRAI - SICOOB CREDIMIL;71207740;71.207.740/0001-41;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+388;CCR SEARA;00204963;00.204.963/0001-07;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+389;CDC SCD S.A.;18394228;18.394.228/0001-79;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;Sim
+390;CECM APOS PENS E IDOSOS - SICOOB COOPERNAPI;16564240;16.564.240/0001-59;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+391;CECM COL GRUPO EMPR A COSTA;20062766;20.062.766/0001-08;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+392;CECM COOPERSERV;05667301;05.667.301/0001-97;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+393;CECM DOS EMPR DAS EMP RANDON;89280960;89.280.960/0001-66;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+394;CECM DOS FUNCIONARIOS DA COMIGO;01062439;01.062.439/0001-01;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+395;CECM DOS TRAB.PORT. DA G.VITOR;03844699;03.844.699/0001-64;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+396;CECM EMP AMERICANA, LIMEIRA E;09579249;09.579.249/0001-78;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+397;CECM EMP INST SF S�O PAULO CAM;03674133;03.674.133/0001-31;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+398;CECM EMP USAGRO;68969625;68.969.625/0001-08;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+399;CECM EMPR CEMIG IND METAL E SERV PUB MUN;17502881;17.502.881/0001-41;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+400;CECM EMPR CENT EL�TRICAS/SC;08850613;08.850.613/0001-20;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+401;CECM EMPR EMP ZILLO LORENZETTI;58022195;58.022.195/0001-50;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+402;CECM EMPR EST HOSP BH RM ZM;19402130;19.402.130/0001-89;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+403;CECM INTEG. MF DP ESTADO RJ;04694278;04.694.278/0001-67;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+404;CECM MAGISTRADOS DE S�O PAULO;51489318;51.489.318/0001-19;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+405;CECM M�D DE PORTO ALEGRE;94433109;94.433.109/0001-66;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+406;CECM MEDICOS E PROFISSIONAIS AREA SAUDE DO BRASIL;42898825;42.898.825/0001-15;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+407;CECM M�DICOS PLANALTO M�DIO RS - CREDISIS/CREDIPLAN;97259253;97.259.253/0001-16;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+408;CECM MILITARES ESTADUAIS DE SC;04572960;04.572.960/0001-87;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+409;CECM PROF �REA NOTARIAL REGISTRAL;07714057;07.714.057/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+410;CECM SERV E EMPREG PUBL MUN BH BETIM BRUMAD CONTAG IBI NL RN;01864151;01.864.151/0001-50;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+411;CECM SERV MUN ITABIRA;16651002;16.651.002/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+412;CECM SERV MUN PO�OS DE CALDAS;41791005;41.791.005/0001-67;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+413;CECM SERV POD JUD TCE ORG PUBL MUN EST FED RJ;02000895;02.000.895/0001-90;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+414;CECM SERV POL MIL SP REGI�O CE;04152107;04.152.107/0001-06;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+415;CECM SICOOB COOPERAC;08071414;08.071.414/0001-13;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+416;CECM SICOOB CRED-ACILPA;09004796;09.004.796/0001-25;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+417;CECM SICOOB CREDSA�DE;02072790;02.072.790/0001-46;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+418;CECM SICOOB METALCRED;04833655;04.833.655/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+419;CECM TRAB CIA PROC DADOS SP;67915868;67.915.868/0001-92;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+420;CECM UNICRED INTEGRA��O;73750424;73.750.424/0001-47;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+421;CECME CHOCOLATES GAROTO LTDA;30949267;30.949.267/0001-90;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+422;CECME EMPR EMP GR ECON RHODIA;57563728;57.563.728/0001-49;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+423;CECMF SECRETARIA DA FAZENDA MG E LIVRE ADMISS�O;16721078;16.721.078/0001-35;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+424;CELCOIN IP S.A.;13935893;13.935.893/0001-09;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;Sim
+425;CENTRAL SICOOB UNI DE CC;04243780;04.243.780/0001-51;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+426;CHRISTIAN FAMILY IP;38406148;38.406.148/0001-01;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+427;CIELO IP S.A.;01027058;01.027.058/0001-91;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+428;CIVIA COOP CRED;10218474;10.218.474/0001-68;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+429;CLARA IP;41538335;41.538.335/0001-45;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+430;CLARO PAY S.A. IP;34878543;34.878.543/0001-28;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+431;CLOUDWALK IP LTDA;18189547;18.189.547/0001-42;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+432;CLUBE AGRO;31841474;31.841.474/0001-90;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+433;COBUCCIO S.A. SCFI;36947229;36.947.229/0001-85;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Direta;Facultativa;Liquidante Especial;N�o;N/A
+434;CONPAY IP S.A.;31531997;31.531.997/0001-30;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+435;CONTA PRONTA IP;12473687;12.473.687/0001-61;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+436;CONTAAZUL IP LTDA.;47381104;47.381.104/0001-57;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+437;COOP  SICOOB M�DIO OESTE;07318874;07.318.874/0001-30;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+438;COOP ARACOOP LTDA. - SICOOB ARACOOP;03320525;03.320.525/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+439;COOP CENTRO NORTE BRASILEIRO;02282709;02.282.709/0001-52;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+440;COOP COOPERFORTE LTDA.;01658426;01.658.426/0001-08;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+441;COOP CREDI&GENTE;82096447;82.096.447/0001-70;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+442;COOP CREDICAPI LTDA - SICOOB CREDICAPI;00804046;00.804.046/0001-63;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+443;COOP CREDICOMIN;09590601;09.590.601/0001-76;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+444;COOP CRESERV CREDISIS;04831810;04.831.810/0001-40;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+445;COOP CRESOL ALIAN�A;07412987;07.412.987/0001-09;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+446;COOP CRESOL ALTERNATIVA;07215632;07.215.632/0001-11;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+447;COOP CRESOL ALTO VALE;07465539;07.465.539/0001-65;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+448;COOP CRESOL AMAZONIA;10520232;10.520.232/0001-24;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+449;COOP CRESOL ARATIBA;04565791;04.565.791/0001-58;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+450;COOP CRESOL ATIVA;07946451;07.946.451/0001-65;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+451;COOP CRESOL �UREA;02904138;02.904.138/0001-40;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+452;COOP CRESOL CENTRO SERRA;01155801;01.155.801/0001-99;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+453;COOP CRESOL CENTRO SUL;02910987;02.910.987/0001-07;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+454;COOP CRESOL CONEX�O;11969853;11.969.853/0001-52;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+455;COOP CRESOL CONFIAN�A;07252614;07.252.614/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+456;COOP CRESOL COOPERACRED;09488496;09.488.496/0001-69;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+457;COOP CRESOL COOPERAR;05983995;05.983.995/0001-71;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+458;COOP CRESOL DESENVOLVIMENTO;05425526;05.425.526/0001-37;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+459;COOP CRESOL ENCOSTAS DA SERRA GERAL;03485130;03.485.130/0001-50;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+460;COOP CRESOL ESSENCIA;06031727;06.031.727/0001-12;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+461;COOP CRESOL EVOLU�AO;02844024;02.844.024/0001-52;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+462;COOP CRESOL FRONTEIRAS PR/SC/SP/ES;05276770;05.276.770/0001-85;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+463;COOP CRESOL GETULIO VARGAS;05241145;05.241.145/0001-06;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+464;COOP CRESOL GOIAS;04490531;04.490.531/0001-60;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+465;COOP CRESOL GRANDES LAGOS PR/SP;06126780;06.126.780/0001-05;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+466;COOP CRESOL HORIZONTE;05277312;05.277.312/0001-60;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+467;COOP CRESOL INOVA�AO;05070112;05.070.112/0001-32;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+468;COOP CRESOL INTEGRACAO;07268499;07.268.499/0001-61;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+469;COOP CRESOL INTERA��O;08055016;08.055.016/0001-03;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+470;COOP CRESOL JACINTO MACHADO;09463721;09.463.721/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+471;COOP CRESOL JACUTINGA;02904125;02.904.125/0001-71;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+472;COOP CRESOL LIDERANCA;02934201;02.934.201/0001-91;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+473;COOP CRESOL LITORAL;05410056;05.410.056/0001-38;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+474;COOP CRESOL MAIS;05269976;05.269.976/0001-88;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+475;COOP CRESOL MATO GROSSO;50735161;50.735.161/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+476;COOP CRESOL MINAS GERAIS;08624548;08.624.548/0001-14;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+477;COOP CRESOL MISS�ES FRONTEIRA RS;08488377;08.488.377/0001-43;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+478;COOP CRESOL NASCENTE;05494591;05.494.591/0001-14;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+479;COOP CRESOL NOROESTE;02663426;02.663.426/0001-50;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+480;COOP CRESOL NORTE PARANAENSE;07925729;07.925.729/0001-18;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+481;COOP CRESOL ORIGENS;05220243;05.220.243/0001-59;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+482;COOP CRESOL PIONEIRA;00971300;00.971.300/0001-18;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+483;COOP CRESOL PLANALTO SERRA SUL;05863726;05.863.726/0001-71;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+484;COOP CRESOL PLANALTO SUL;02766672;02.766.672/0001-38;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+485;COOP CRESOL PRIMATO CREDI;53575491;53.575.491/0001-65;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+486;COOP CRESOL PROGRESSO;02448310;02.448.310/0001-07;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+487;COOP CRESOL RAIZ;17343510;17.343.510/0001-64;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+488;COOP CRESOL RIO GRANDE DO SUL;06139650;06.139.650/0001-07;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+489;COOP CRESOL S�O VALENTIM;03015152;03.015.152/0001-56;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+490;COOP CRESOL SERRA MAR;07958405;07.958.405/0001-86;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+491;COOP CRESOL TRADICAO;04350225;04.350.225/0001-29;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+492;COOP CRESOL TRANSAMAZ�NICA;24431221;24.431.221/0001-82;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+493;COOP CRESOL TRANSFORMA��O;04261151;04.261.151/0001-54;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+494;COOP CRESOL TREZE DE MAIO;09330158;09.330.158/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+495;COOP CRESOL TRIUNFO;08560508;08.560.508/0001-56;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+496;COOP CRESOL UNIAO;02446089;02.446.089/0001-40;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+497;COOP CRESOL UNIAO DOS VALES;05231945;05.231.945/0001-38;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+498;COOP CRESOL VALE;07320890;07.320.890/0001-68;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+499;COOP CRESOL VALE EUROPEU;07512780;07.512.780/0001-06;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+500;COOP CRESOL VANGUARDA;03965737;03.965.737/0001-37;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+501;COOP CRESOL XANXERE;07509426;07.509.426/0001-14;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+502;COOP DE AGRICULTORES E AEROPORTU�RIOS DO BRASIL;01330387;01.330.387/0001-07;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+503;COOP DE CRED E INVEST LIBERDADE - SICREDI LIBERDADE;88530142;88.530.142/0001-01;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+504;COOP DE CR�DITO SICOOB COSTA DO DESCOBRIMENTO LTDA.;01205736;01.205.736/0001-69;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+505;COOP DO ESTADO DE GOI�S;04406371;04.406.371/0001-29;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+506;COOP DO ESTADO DO ACRE LTDA.;01608685;01.608.685/0001-16;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+507;COOP EVOLUA;10311218;10.311.218/0001-10;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+508;COOP FRONTEIRAS;03612764;03.612.764/0001-26;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+509;COOP INVEST INT SOL VALE DAS �GUAS PR/MG;04663561;04.663.561/0001-21;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+510;COOP JUST GOIAS E CELG;09552111;09.552.111/0001-85;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+511;COOP LIVRE ADMISS�O DE ASSOCIADOS SICOOB CRUZ ALTA LTDA;73326449;73.326.449/0001-18;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+512;COOP NOVOS CAMPOS;78862083;78.862.083/0001-15;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+513;COOP POL FED - SICREDI POL;03000142;03.000.142/0001-47;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+514;COOP SICOOB BRMIL LTDA.;04649337;04.649.337/0001-85;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+515;COOP SICOOB BURITIS;05247312;05.247.312/0001-18;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+516;COOP SICOOB CERRADO;05222094;05.222.094/0001-67;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+517;COOP SICOOB CONFIAN�A;07097064;07.097.064/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+518;COOP SICOOB COOPEREMB;46642294;46.642.294/0001-56;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+519;COOP SICOOB COOPERPLAN CREDSEF;03603683;03.603.683/0001-60;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+520;COOP SICOOB CREDIAUC;78840071;78.840.071/0001-90;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+521;COOP SICOOB CREDIJUSTRA;37079720;37.079.720/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+522;COOP SICOOB CREDIMOGIANA;69346856;69.346.856/0001-10;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+523;COOP SICOOB CREDIP;02015588;02.015.588/0001-82;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+524;COOP SICOOB CREDUNI;03428338;03.428.338/0001-37;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+525;COOP SICOOB EXECUTIVO LTDA.;00694877;00.694.877/0001-20;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+526;COOP SICOOB MANTIQUEIRA;71698674;71.698.674/0001-50;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+527;COOP SICOOB PRIMAVERA;05241619;05.241.619/0001-01;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+528;COOP SICOOB PRO;44469161;44.469.161/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+529;COOP SICOOB UNI SUDESTE;86389236;86.389.236/0001-87;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+530;COOP SICOOB UNI SUL MS;37554441;37.554.441/0001-45;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+531;COOP SICREDI AGROEMPRESARIAL;79457883;79.457.883/0001-13;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+532;COOP SICREDI AJURIS;03750034;03.750.034/0001-91;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+533;COOP SICREDI ALIAN�A;87795639;87.795.639/0001-99;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+534;COOP SICREDI ALIAN�A;79052122;79.052.122/0001-81;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+535;COOP SICREDI ALT SERRA RS/SC;92555150;92.555.150/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+536;COOP SICREDI ALTA NOROESTE SP;04484490;04.484.490/0001-08;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+537;COOP SICREDI ALTSERT�O PARAIBANO;09343038;09.343.038/0001-31;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+538;COOP SICREDI ARAXINGU;33021064;33.021.064/0001-28;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+539;COOP SICREDI BANDEIRANTES;04853988;04.853.988/0001-92;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+540;COOP SICREDI BIOMAS;33022690;33.022.690/0001-39;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+541;COOP SICREDI BOTUCARA� RS/MG;87900601;87.900.601/0001-39;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+542;COOP SICREDI CAMINHO DAS �GUAS RS;95213211;95.213.211/0001-19;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+543;COOP SICREDI CAMPO GRANDE MS/GO;03042597;03.042.597/0001-25;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+544;COOP SICREDI CAMPOS GERAIS E GRANDE CURITIBA PR/SP;81466286;81.466.286/0001-05;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+545;COOP SICREDI CELEIRO DO MT;26555235;26.555.235/0001-33;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+546;COOP SICREDI CELEIRO OESTE;03566655;03.566.655/0001-10;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+547;COOP SICREDI CEN OEST PAULISTA;04463602;04.463.602/0001-36;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+548;COOP SICREDI CENT SUL PR/SC/RJ;78907607;78.907.607/0001-47;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+549;COOP SICREDI CENTRO PERNAMBUCANA;41255225;41.255.225/0001-76;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+550;COOP SICREDI CENTRO SERRA;87067757;87.067.757/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+551;COOP SICREDI CENTRO-SUL MS/BA;26408161;26.408.161/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+552;COOP SICREDI CERRADO GO;06332931;06.332.931/0001-73;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+553;COOP SICREDI CONFIAN�A;89049738;89.049.738/0001-57;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+554;COOP SICREDI COOABCRED RS;19962468;19.962.468/0001-95;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+555;COOP SICREDI COOPERJURIS;08041950;08.041.950/0001-76;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+556;COOP SICREDI CREDENOREG;06078926;06.078.926/0001-86;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+557;COOP SICREDI CREDJURIS;04886317;04.886.317/0001-28;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+558;COOP SICREDI CULTURAS RS/MG;90729369;90.729.369/0001-22;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+559;COOP SICREDI DEXIS;79342069;79.342.069/0001-53;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+560;COOP SICREDI EDUCA��O RS;04525997;04.525.997/0001-54;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+561;COOP SICREDI EMPREENDEDORES;07070495;07.070.495/0001-74;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+562;COOP SICREDI ESS�NCIA;87733077;87.733.077/0001-59;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+563;COOP SICREDI EVOLU��O;35571249;35.571.249/0001-31;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+564;COOP SICREDI EXPANS�O;41180092;41.180.092/0001-16;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+565;COOP SICREDI FRONTEIR PR/SC/SP;82527557;82.527.557/0001-40;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+566;COOP SICREDI GERA��ES RS/MG;88471024;88.471.024/0001-70;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+567;COOP SICREDI GRANDES LAGOS;81115149;81.115.149/0001-18;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+568;COOP SICREDI GRANDES RIOS;37442605;37.442.605/0001-42;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+569;COOP SICREDI IBIRAIARAS RS/MG;89990501;89.990.501/0001-76;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+570;COOP SICREDI IGUA�U PR/SC E REGI�O METROP. DE CAMPINAS/SP;84974278;84.974.278/0001-50;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+571;COOP SICREDI INTEGRA��O BAHIA;97489280;97.489.280/0001-85;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+572;COOP SICREDI INTEGRA��O MT/AP/PA;26549311;26.549.311/0001-06;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+573;COOP SICREDI INTEGRA��O PR/SC;81054686;81.054.686/0001-03;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+574;COOP SICREDI INTEGRA��O RS/MG;91159764;91.159.764/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+575;COOP SICREDI INTERESTADOS;90497256;90.497.256/0001-49;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+576;COOP SICREDI LEN��IS;05545390;05.545.390/0001-07;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+577;COOP SICREDI MEDICRED;02924977;02.924.977/0001-20;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+578;COOP SICREDI MORADA DO SOL SP;73113243;73.113.243/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+579;COOP SICREDI MP;03662047;03.662.047/0001-09;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+580;COOP SICREDI NOROESTE SP;03065046;03.065.046/0001-87;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+581;COOP SICREDI NORTE;83315408;83.315.408/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+582;COOP SICREDI NORTE SC;02843443;02.843.443/0001-70;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+583;COOP SICREDI NORTE SUL;79063574;79.063.574/0001-69;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+584;COOP SICREDI NOSSA TERRA PR/SP;81192106;81.192.106/0001-36;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+585;COOP SICREDI NOVOS HORIZONTES PR/SP/RJ;07206072;07.206.072/0001-39;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+586;COOP SICREDI ORIGENS RS;92796564;92.796.564/0001-09;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+587;COOP SICREDI OURO BRANCO RS/MG;87853206;87.853.206/0001-42;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+588;COOP SICREDI OURO VERDE MT;26529420;26.529.420/0001-53;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+589;COOP SICREDI PARANAPANEMA SERRANA PR/SP/RJ;79086997;79.086.997/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+590;COOP SICREDI PIONEIRA RS;91586982;91.586.982/0001-09;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+591;COOP SICREDI PLAN CENTRAL;10736214;10.736.214/0001-84;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+592;COOP SICREDI PLANALT DAS �GUAS;77984870;77.984.870/0001-77;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+593;COOP SICREDI PLANALTO RS/MG;88038260;88.038.260/0001-05;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+594;COOP SICREDI PROGRESSO PR/SP;76059997;76.059.997/0001-17;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+595;COOP SICREDI RAIZES RS/SC/MG;88099247;88.099.247/0001-58;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+596;COOP SICREDI REG CENTRO RS/MG;95594941;95.594.941/0001-07;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+597;COOP SICREDI REG PROD RS/SC/MG;89468565;89.468.565/0001-01;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+598;COOP SICREDI REGI�O DOS VALES;89126130;89.126.130/0001-89;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+599;COOP SICREDI RIO GRANDE DO NORTE;70038237;70.038.237/0001-47;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+600;COOP SICREDI RIO PARAN�;81206039;81.206.039/0001-61;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+601;COOP SICREDI RIO RJ;72128440;72.128.440/0001-30;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+602;COOP SICREDI ROTA DAS TERRAS;87510475;87.510.475/0001-06;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+603;COOP SICREDI SEMENTES DO SUL;87900411;87.900.411/0001-11;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+604;COOP SICREDI SERIGY SE/BA;02923389;02.923.389/0001-72;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+605;COOP SICREDI SERRANA RS;90608712;90.608.712/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+606;COOP SICREDI SOMA;82065285;82.065.285/0001-03;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+607;COOP SICREDI SUDOESTE MT/PA;32995755;32.995.755/0001-60;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+608;COOP SICREDI SUL DO MARANH�O;26191078;26.191.078/0001-24;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+609;COOP SICREDI SUL MINAS RS/MG;87784088;87.784.088/0001-68;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+610;COOP SICREDI SUL SC;03793242;03.793.242/0001-78;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+611;COOP SICREDI TRADI��O RS;03212823;03.212.823/0001-79;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+612;COOP SICREDI UNI�O MS/TO E OESTE DA BA;24654881;24.654.881/0001-22;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+613;COOP SICREDI UNI�O RS;88894548;88.894.548/0001-73;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+614;COOP SICREDI UNIESTADOS;87780268;87.780.268/0001-71;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+615;COOP SICREDI UNIVALES MT/RO;70431630;70.431.630/0001-04;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+616;COOP SICREDI VALE DO PIQUIRI;81099491;81.099.491/0001-71;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+617;COOP SICREDI VALE DO RIO PARDO;95424891;95.424.891/0001-10;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+618;COOP SICREDI VALE LITORAL SC;10348181;10.348.181/0001-03;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;Sim
+619;COOP SICREDI VALE S�O FRANCISCO;04237413;04.237.413/0001-45;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+620;COOP SICREDI VANGUARDA PR/SP/RJ;78414067;78.414.067/0001-60;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+621;COOP SICREDI VEREDAS;72257793;72.257.793/0001-30;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+622;COOP SICREDI VL DO CERRADO;32983165;32.983.165/0001-17;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+623;COOP SICREDI VL JAGUA ZN MATA;87780284;87.780.284/0001-64;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+624;COOP SICREDI VLR SUSTENT PR/SP;81706616;81.706.616/0001-84;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+625;COOP SUL;05888589;05.888.589/0001-20;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+626;COOP SULCREDI AMPLEA;08253539;08.253.539/0001-64;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+627;COOP TRANSPOCRED;08075352;08.075.352/0001-18;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+628;COOP UNICRED VALE LTDA.;73443863;73.443.863/0001-07;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+629;COOP �NILOS;02405189;02.405.189/0001-28;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+630;COOP UNIPRIME CREDICANA;44373041;44.373.041/0001-07;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+631;COOP UNIPRIME SUL;01572667;01.572.667/0001-21;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+632;COOP UNIQUE BR LTDA.;73647935;73.647.935/0001-38;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+633;COOP V. ALTO VALE;16779741;16.779.741/0001-52;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+634;COOP VIACREDI;82639451;82.639.451/0001-38;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+635;COOP. CRED. POUP. INVEST. CONEX�O;87733770;87.733.770/0001-21;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+636;COOPCENTRAL AILOS;05463212;05.463.212/0001-29;Cooperativa de Cr�dito;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;N�o
+637;COOPCENTRAL DE ECON. E CR�DITO SICOOB UNIMAIS RIO LTDA.;14568725;14.568.725/0001-95;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+638;COOPCENTRAL SICOOB NOVA CENTRAL LTDA.;33416108;33.416.108/0001-19;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+639;COOPER CARD IP;05938780;05.938.780/0003-09;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+640;COOPERATIVA DE CR�DITO COOPERA��O - SICREDI COOPERA��O;87779625;87.779.625/0001-81;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+641;COOPERATIVA DE CR�DITO CREDIJEQUITINHONHA LTDA.;71243034;71.243.034/0001-55;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+642;COOPERATIVA DE CR�DITO LIVRE ADMISS�O SICOOB OURICRED;02179673;02.179.673/0001-86;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+643;COOPERATIVA DE CR�DITO SAROM;66402207;66.402.207/0001-09;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+644;COOPSERVIDOR ES;02475222;02.475.222/0001-96;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+645;CORA SCFI;37880206;37.880.206/0001-63;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+646;CORPX BANK IP S.A.;36741675;36.741.675/0001-39;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+647;CPC VALE DO RIO DOCE;25606237;25.606.237/0001-41;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+648;CRED.UFES;27302181;27.302.181/0001-67;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+649;CREDCREA;05979692;05.979.692/0001-85;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+650;CREDIALIAN�A CCR;78157146;78.157.146/0001-32;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+651;CREDICOAMO;81723108;81.723.108/0001-04;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+652;CREDIFIT SCD S.A.;39676772;39.676.772/0001-83;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+653;CREDISAN CC;62109566;62.109.566/0001-03;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+654;CREDISIS - CENTRAL DE COOPERATIVAS DE CR�DITO LTDA.;04632856;04.632.856/0001-30;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+655;CREDISIS CAPITALCREDI - CCLA DO ACRE LTDA.;05439425;05.439.425/0001-15;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+656;CREDISIS COOPESA;06975532;06.975.532/0001-20;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+657;CREDISIS CREDIARI COOP LTDA.;03222753;03.222.753/0001-30;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+658;CREDISIS OESTE - CCI DO OESTE;04985665;04.985.665/0001-52;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+659;CREDISIS PRIMACREDI CC;26563270;26.563.270/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+660;CREDISIS SUDOESTE/RO;03985375;03.985.375/0001-46;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+661;CREDISIS/CREDISUL COOPERATIVA DE CR�DITO;07494300;07.494.300/0001-13;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+662;CREDJUST - CCM INTEGRANTES DA;04608925;04.608.925/0001-70;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+663;CREDSYSTEM IP;;04.670.195/0001-38;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+664;CREDSYSTEM SCD S.A.;39664698;39.664.698/0001-85;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+665;CREFISA S.A. CFI;60779196;60.779.196/0001-96;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+666;CRESOL CONFEDERA��O;10398952;10.398.952/0001-69;Cooperativa de Cr�dito;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+667;CREVISC;10143743;10.143.743/0001-74;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+668;CRYSTAL IP;;43.561.343/0001-38;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+669;CSU DIGITAL IP S.A.;01896779;01.896.779/0001-38;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+670;CUMBUCA IP LTDA.;;44.353.942/0001-29;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+671;DELCRED SCD S.A.;38224857;38.224.857/0001-68;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+672;DGBK CREDIT S.A. - SOCIEDADE DE CR�DITO DIRETO.;48584954;48.584.954/0001-15;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+673;DIZCONTA;39929224;39.929.224/0001-18;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+674;DLOCAL BRASIL IP S.A.;25021356;25.021.356/0001-32;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+675;DM SCFI;91669747;91.669.747/0001-92;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+676;DOCK IP S.A.;13370835;13.370.835/0001-85;Institui��o de Pagamento;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;N�o
+677;DOLARAPP;27126513;27.126.513/0001-08;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+678;DOTZPAY IP;32024691;32.024.691/0001-50;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+679;E2E PAY INSTITUICAO DE PAGAMEN;18639407;18.639.407/0001-29;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+680;EASY PAGO;22181404;22.181.404/0001-61;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+681;EBANX IP LTDA.;21018182;21.018.182/0001-06;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+682;EBURY BCO DE C�MBIO S.A.;13059145;13.059.145/0001-00;Banco de C�mbio;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+683;EF� S.A. - IP;09089356;09.089.356/0001-18;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+684;EMPRESA DE BENEF�CIOS IP LTDA.;33449007;33.449.007/0001-44;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+685;ENOQ PAY;35990763;35.990.763/0001-01;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+686;EQUIS BANK;33641877;33.641.877/0001-10;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+687;EWALLY IP S.A.;00714671;00.714.671/0001-14;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+688;EXPAG SOLU��ES EM PAGAMENTOS;32906701;32.906.701/0001-80;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+689;F D GOLD DTVM LTDA;08673569;08.673.569/0001-20;Sociedade Distribuidora de TVM;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+690;FACILITA IP S.A.;10789035;10.789.035/0001-05;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+691;FFCRED SCD S.A.;39738065;39.738.065/0001-74;Sociedade de Cr�dito Direto;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+692;FIDUCIA SCMEPP LTDA;04307598;04.307.598/0001-17;Sociedade de Cr�dito ao Microempreendedor;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+693;FINNET S/A IP;;05.607.266/0002-00;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+694;FISERV DO BRASIL IP;04962772;04.962.772/0001-65;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+695;FITBANK IP;13203354;13.203.354/0001-85;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+696;FLAGSHIP IP LTDA;23114447;23.114.447/0001-97;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+697;FURNAS;33370115;33.370.115/0001-27;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+698;G5 SCD SA;51212088;51.212.088/0001-46;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+699;GAZINCRED S.A. SCFI;11760553;11.760.553/0001-69;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+700;GERU SCD S.A.;37763847;37.763.847/0001-38;Sociedade de Cr�dito Direto;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+701;GLOBAL SCM LTDA;11165756;11.165.756/0001-07;Sociedade de Cr�dito ao Microempreendedor;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+702;GOOGLE PAY BRASIL IP LTDA.;43394419;43.394.419/0001-88;Institui��o de Pagamento;Sim;Indireta;Facultativa;Iniciador;Sim;N/A
+703;GOWD IP LTDA.;33630661;33.630.661/0001-50;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+704;GRECALE SOLUCOES EM MEIOS DE P;39331592;39.331.592/0001-60;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+705;GREENCRED CC;02347114;02.347.114/0001-38;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+706;HBI SCD;04849745;04.849.745/0001-80;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+707;HEMERA DTVM LTDA.;39669186;39.669.186/0001-01;Sociedade Distribuidora de TVM;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+708;HINOVA PAY IP S.A.;27970567;27.970.567/0001-47;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+709;HR DIGITAL SCD;44292580;44.292.580/0001-03;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+710;HSCM SCMEPP LTDA.;07693858;07.693.858/0001-28;Sociedade de Cr�dito ao Microempreendedor;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+711;HYPER WALLET IP LTDA;07136847;07.136.847/0001-47;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+712;IBBA;02507780;02.507.780/0001-96;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+713;ID CTVM;16695922;16.695.922/0001-09;Sociedade Corretora de TVM;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+714;IDEA MAKER IP LTDA;45860531;45.860.531/0001-92;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+715;IFOOD PAGO IP;19468242;19.468.242/0001-32;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+716;INCO SEP S.A.;35340796;35.340.796/0001-06;Sociedade de Empr�stimo entre Pessoas;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+717;INDEPEND�NCIA CC;04306351;04.306.351/0001-86;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;Sim;Sim
+718;INFINIA BRASIL IP LTDA.;;51.982.465/0001-26;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+719;INFOPAGO;82842386;82.842.386/0001-43;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+720;INICIADOR IP LTDA;;44.471.172/0001-19;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+721;INOVANTI IP S.A.;37511258;37.511.258/0001-62;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+722;INTEGRA��O DE CR�DITO E COBRAN�A SCD;51118615;51.118.615/0001-58;Sociedade de Cr�dito Direto;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+723;INTRA DTVM;15489568;15.489.568/0001-95;Sociedade Distribuidora de TVM;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+724;IPAG PAGAMENTOS DIGITAIS;27810157;27.810.157/0001-39;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+725;ISSUER IP LTDA.;34747388;34.747.388/0001-00;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+726;ITA� UNIBANCO S.A.;60701190;60.701.190/0001-04;Banco M�ltiplo;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;Sim
+727;IUGU IP S.A.;15111975;15.111.975/0001-64;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+728;J17 - SCD S/A;40475846;40.475.846/0001-00;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+729;JRM2;40735713;40.735.713/0001-18;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+730;KANASTRA CFI;49288113;49.288.113/0001-23;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+731;KIKAI SCD S.A.;43978697;43.978.697/0001-82;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+732;KIWIFY IP;53908413;53.908.413/0001-35;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+733;KLAVI IP;;44.459.799/0001-54;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+734;KREDIT IP S/A;34678263;34.678.263/0001-76;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+735;LEND IP LTDA.;;44.154.779/0001-75;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+736;LIBERCARD;09370323;09.370.323/0001-41;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+737;LINA INSTITUICAO DE PAGAMENTO S.A;;37.663.090/0001-00;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+738;LISTO SCD S.A.;34088029;34.088.029/0001-99;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+739;LOGCARD BRASIL;19981015;19.981.015/0001-06;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+740;LYRA COLLECT;31985422;31.985.422/0001-97;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+741;MAG IP LTDA.;21995256;21.995.256/0001-56;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+742;MAGALUPAY;13884775;13.884.775/0001-19;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+743;MAGEN IP;17028875;17.028.875/0001-02;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+744;MAGNUM SCD;44683140;44.683.140/0001-87;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+745;MAPBANK;14615234;14.615.234/0001-58;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+746;MAPS IP LTDA.;45548763;45.548.763/0001-00;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+747;MAX IP;54024532;54.024.532/0001-98;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+748;M�NTORE IP S.A.;32343119;32.343.119/0001-53;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+749;MERCADO BITCOIN IP LTDA;11351086;11.351.086/0001-13;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+750;MERCADO PAGO IP LTDA.;10573521;10.573.521/0001-91;Institui��o de Pagamento;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;Sim
+751;MH SCD S.A.;51834986;51.834.986/0001-36;Sociedade de Cr�dito Direto;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;Sim
+752;MICROCASH SCMEPP LTDA.;45756448;45.756.448/0001-78;Sociedade de Cr�dito ao Microempreendedor;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;Sim
+753;MIDWAY S.A. - SCFI;09464032;09.464.032/0001-12;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+754;MONETARIE SCD;46026562;46.026.562/0001-05;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+755;MONEY CLOUD IP S.A.;30153943;30.153.943/0001-15;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+756;MOUNT PAY;31166683;31.166.683/0001-85;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+757;MT IP S.A.;50871921;50.871.921/0001-06;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+758;MUEVY IP S.A.;;46.297.307/0001-05;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+759;MUITO IP LTDA.;39576810;39.576.810/0001-26;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+760;MW IP LTDA.;53822116;53.822.116/0001-72;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+761;NDD;06255692;06.255.692/0001-03;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+762;NEL3 PAY IP LTDA.;12573115;12.573.115/0001-54;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+763;NEON PAGAMENTOS S.A. IP;20855875;20.855.875/0001-82;Institui��o de Pagamento;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;N�o
+764;NG CASH IP;40710595;40.710.595/0001-93;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+765;NOVO BCO CONTINENTAL S.A. - BM;74828799;74.828.799/0001-45;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+766;NSTECH IP S.A.;01648418;01.648.418/0001-72;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+767;NU PAGAMENTOS - IP;18236120;18.236.120/0001-58;Institui��o de Pagamento;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;N�o
+768;NUMBRS SCD S.A.;38129006;38.129.006/0001-36;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+769;NUVENDE;38297374;38.297.374/0001-93;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+770;OCTA SCD S.A.;39416705;39.416.705/0001-20;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+771;OKTO IP;30980539;30.980.539/0001-15;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N/A
+772;OMIE IP LTDA.;;43.010.260/0001-50;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+773;OMNI BANCO S.A.;60850229;60.850.229/0001-47;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+774;ONEKEY PAYMENTS IP S.A.;35210410;35.210.410/0001-41;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+775;ONLY UP;29477089;29.477.089/0001-63;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+776;OPEA SCD;39519944;39.519.944/0001-05;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+777;OURIBANK S.A.;78632767;78.632.767/0001-20;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+778;OWEM PAY;37839059;37.839.059/0001-88;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+779;PAGARE;71962609;71.962.609/0001-90;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+780;PAGARE IP S.A.;25104230;25.104.230/0001-21;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+781;PAGCERTO IP LTDA.;17819084;17.819.084/0001-92;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+782;PAGHIPER IP LTDA.;20110153;20.110.153/0001-07;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+783;PAGME IP LTDA;34471744;34.471.744/0001-06;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+784;PAGOL SCD;48176336;48.176.336/0001-36;Sociedade de Cr�dito Direto;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+785;PAGPRIME IP;30944783;30.944.783/0001-22;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+786;PAGSEGURO INTERNET IP S.A.;08561701;08.561.701/0001-01;Institui��o de Pagamento;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;Sim;N�o
+787;PAGSMILE IP LTDA.;37753531;37.753.531/0001-65;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+788;PAGSTAR IP S.A.;40478262;40.478.262/0001-80;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+789;PAGUEVELOZ IP LTDA.;03816413;03.816.413/0001-37;Institui��o de Pagamento;Sim;Indireta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+790;PARANA BCO S.A.;14388334;14.388.334/0001-99;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+791;PARATI - CFI S.A.;03311443;03.311.443/0001-91;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+792;PAY BROKERS IP;40820176;40.820.176/0001-04;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+793;PAY IP S.A.;36690516;36.690.516/0001-52;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+794;PAY2ALL IP LTDA.;44815065;44.815.065/0001-60;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+795;PAY4FUN IP S.A.;20757199;20.757.199/0001-04;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+796;PAYMEE BRASIL IP S.A.;28683892;28.683.892/0001-91;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+797;PEFISA S.A. - C.F.I.;43180355;43.180.355/0001-12;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+798;PICPAY;22896431;22.896.431/0001-10;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+799;PICPAY BANK - BANCO M�LTIPLO S.A;09516419;09.516.419/0001-75;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+800;PINBANK IP;17079937;17.079.937/0001-05;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+801;PINPAG IP S.A.;17768068;17.768.068/0001-18;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+802;PLANNER SOCIEDADE DE CR�DITO DIRETO;05684234;05.684.234/0001-19;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+803;PLUGGY BRASIL IP LTDA.;;37.943.755/0001-30;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+804;PPRO BRASIL;21041840;21.041.840/0001-72;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+805;PROTEGE CASH;40276692;40.276.692/0001-10;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+806;PROTOTYPE IP S.A.;35713491;35.713.491/0001-00;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N/A
+807;PROVER PROMOCAO DE VENDAS IP LTDA.;20308187;20.308.187/0001-00;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+808;QI CTVM S.A.;62285390;62.285.390/0001-40;Sociedade Corretora de TVM;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+809;QI SCD S.A.;32402502;32.402.502/0001-35;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+810;QUANTO NETWORK IP;;42.064.545/0001-01;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+811;QUERO-QUERO VERDECARD IP S.A.;01722480;01.722.480/0001-67;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;Sim
+812;REAG IP;36272465;36.272.465/0001-49;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+813;RECARGAPAY IP LTDA.;11275560;11.275.560/0001-75;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+814;REPASSES FINANCEIROS E SOLUCOES TECNOLOGICAS IP S.A.;40473435;40.473.435/0001-78;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+815;REPOM;65697260;65.697.260/0001-03;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+816;REVOLUT SCD S.A.;51342763;51.342.763/0001-51;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+817;ROADCARD IP S.A.;12815827;12.815.827/0001-32;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+818;SANTS SCD S.A.;52440987;52.440.987/0001-69;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+819;SAQ;35535240;35.535.240/0001-75;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+820;SEFER INVESTIMENTOS DTVM LTDA;00329598;00.329.598/0001-67;Sociedade Distribuidora de TVM;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+821;SER FINANCE SCD S.A.;47873449;47.873.449/0001-28;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+822;SERVELOJA;10773370;10.773.370/0001-15;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+823;SERVICOOP;03973814;03.973.814/0001-09;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+824;SERVNET IP LTDA.;29759316;29.759.316/0001-43;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+825;SHOPEE;38372267;38.372.267/0001-82;Institui��o de Pagamento;Sim;Indireta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+826;SICOOB AMAZ�NIA;05203605;05.203.605/0001-01;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+827;SICOOB CENTRAL NE;70116611;70.116.611/0001-85;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+828;SICOOB COCRED CC;71328769;71.328.769/0001-81;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+829;SICOOB CONEX�O;32430233;32.430.233/0001-10;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+830;SICOOB COOPERMAIS;31804966;31.804.966/0001-05;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+831;SICOOB COOPVALE;33924028;33.924.028/0001-74;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+832;SICOOB CRED COPERCANA;64739121;64.739.121/0001-32;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+833;SICOOB CREDFAZ;00952415;00.952.415/0001-65;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+834;SICOOB CREDICONSUMO CC;47074323;47.074.323/0001-93;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+835;SICOOB CREDICOOP;41931221;41.931.221/0001-60;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+836;SICOOB CREDIGOI�S CC;37255049;37.255.049/0001-03;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+837;SICOOB CREDILEITE;86585049;86.585.049/0001-79;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+838;SICOOB CREDIMED - CCLA DE UBERABA LTDA;71336432;71.336.432/0001-16;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+839;SICOOB CREDIROCHAS;03358914;03.358.914/0001-17;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+840;SICOOB CREDISUL;03632872;03.632.872/0001-60;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+841;SICOOB CREDIUNI�O;02448839;02.448.839/0001-12;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+842;SICOOB CRESSEM - CECM SERV MUN REG METR VALE PARAIBA E LITOR;54190525;54.190.525/0001-66;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+843;SICOOB EMPRESARIAL;05856736;05.856.736/0001-80;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+844;SICOOB EMPRESAS RJ;04120633;04.120.633/0001-94;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+845;SICOOB FLUMINENSE;02931668;02.931.668/0001-88;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+846;SICOOB JUDICI�RIO;37076205;37.076.205/0001-60;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+847;SICOOB LESTE;02493000;02.493.000/0001-04;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+848;SICOOB POTIGUAR;02382755;02.382.755/0001-23;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+849;SICOOB SUL;32467086;32.467.086/0001-53;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+850;SICOOB SUL-LITOR�NEO;32474884;32.474.884/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+851;SICOOB SUL-SERRANO;00815319;00.815.319/0001-75;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+852;SICOOB UFVCREDI;02794761;02.794.761/0001-98;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+853;SICOOB UNIMAIS CENTRO LESTE PAULISTA;01259518;01.259.518/0001-07;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+854;SICOOB VALE DOS PINHAIS;86791837;86.791.837/0001-11;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+855;SICREDI INTEGRA��O DE ESTADOS RS/SC/MG;87781530;87.781.530/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+856;SICREDI RECIFE;70241658;70.241.658/0001-70;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+857;SIMPAUL;68757681;68.757.681/0001-70;Sociedade Corretora de TVM;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+858;SIMPAY PAGAMENTOS LTDA;33982918;33.982.918/0001-32;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+859;SISPRIME DO BRASIL - COOP;02398976;02.398.976/0001-90;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+860;SMART SOLUTIONS GROUP IP LTDA;37470405;37.470.405/0001-01;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+861;SOC CC SICOOB COOPERE;73398646;73.398.646/0001-42;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+862;SOCIAL BANK S/A;15173776;15.173.776/0001-80;Banco M�ltiplo;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+863;SOCINAL S.A. CFI;03881423;03.881.423/0001-56;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+864;SOCRED SA - SCMEPP;09210106;09.210.106/0001-94;Sociedade de Cr�dito ao Microempreendedor;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;Sim
+865;SOMAPAY SCD S.A.;44705774;44.705.774/0001-93;Sociedade de Cr�dito Direto;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+866;SRM BANK;22575466;22.575.466/0001-58;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+867;STARK BANK S.A. - IP;20018183;20.018.183/0001-80;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+868;STARK SCD S.A.;39908427;39.908.427/0001-28;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Liquidante Especial;N�o;N/A
+869;STATER PAY INSTITUICAO DE PAGA;37319859;37.319.859/0001-78;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+870;STN;00394460;00.394.460/0409-50;Governo;N�o;Direta;Facultativa;Ente Governamental;N�o;N/A
+871;STONE IP S.A.;16501555;16.501.555/0001-57;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+872;SUMUP SCD S.A.;37241230;37.241.230/0001-52;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+873;SUPERL�GICA SCD S.A.;43599047;43.599.047/0001-26;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+874;SWAP IP S.A.;31680151;31.680.151/0001-61;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+875;TBANKS IP S.A.;;46.004.634/0001-13;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Sim;N/A
+876;TRANSFEERA IP S.A.;27084098;27.084.098/0001-69;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+877;TRANSFERO IP LTDA.;47133056;47.133.056/0001-88;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+878;TRINUS SCD S.A.;40654622;40.654.622/0001-58;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+879;TRIO IP LTDA.;49931906;49.931.906/0001-19;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+880;TYCOON TECHNOLOGY IIP S.A;26615279;26.615.279/0001-01;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+881;UNAVANTI SCD S/A;42047025;42.047.025/0001-90;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+882;UNICRED AMPLA;71163315;71.163.315/0001-06;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+883;UNICRED COALIZ�O;04445917;04.445.917/0001-50;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+884;UNICRED DO BRASIL;00315557;00.315.557/0001-11;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+885;UNICRED DO ESTADO DE S�O PAULO;71884498;71.884.498/0001-40;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+886;UNICRED ELEVA;95163002;95.163.002/0001-08;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+887;UNICRED HORIZONTES;01526924;01.526.924/0001-99;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+888;UNICRED PIONEIRA;94243839;94.243.839/0001-02;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+889;UNICRED PREMIUM CAPITAL;01635462;01.635.462/0001-48;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+890;UNICRED PROSPERAR;01705236;01.705.236/0001-96;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+891;UNICRED RA�ZES;36900256;36.900.256/0001-00;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+892;UNICRED SUDOESTE DA BAHIA;02833202;02.833.202/0001-40;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+893;UNICRED SUL DE MINAS;71418784;71.418.784/0001-10;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+894;UNIPRIME COOPCENTRAL LTDA.;03046391;03.046.391/0001-73;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+895;UNIPRIME DO IGUA�U - CC POUP INV;01848322;01.848.322/0001-58;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+896;UNIPRIME PIONEIRA CC;01286361;01.286.361/0001-09;Cooperativa de Cr�dito;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+897;UNLIMIT IP LTDA.;35542555;35.542.555/0001-40;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+898;UP.P SEP S.A.;35977097;35.977.097/0001-71;Sociedade de Empr�stimo entre Pessoas;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+899;URBANO S.A. SCFI;53842122;53.842.122/0001-91;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+900;UY3 SCD S/A;39587424;39.587.424/0001-30;Sociedade de Cr�dito Direto;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;Sim
+901;UZZIPAY IP S.A.;32192325;32.192.325/0001-00;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+902;V3 IP S.A.;38320462;38.320.462/0001-69;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+903;VALEPAY BRASIL IP;28220872;28.220.872/0001-84;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+904;VBS SCD S.A.;54264235;54.264.235/0001-10;Sociedade de Cr�dito Direto;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+905;VILLELA IP S.A.;33423888;33.423.888/0001-24;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+906;VIVO PAY SCD S.A.;57487987;57.487.987/0001-38;Sociedade de Cr�dito Direto;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+907;VOLUS IP LTDA.;03817702;03.817.702/0001-50;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+908;VORTX DTVM LTDA.;22610500;22.610.500/0001-88;Sociedade Distribuidora de TVM;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+909;WASU IP LTDA.;49686505;49.686.505/0001-40;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+910;WE PAY OUT IP LTDA.;32708748;32.708.748/0001-30;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Sim;N�o
+911;WILL FINANCEIRA S.A.CFI;23862762;23.862.762/0001-00;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Direta;Obrigat�ria;Provedor de Conta Transacional;N�o;N�o
+912;WISE BRASIL IP LTDA.;40571694;40.571.694/0001-31;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+913;WOOVI IP LTDA.;54811417;54.811.417/0001-63;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+914;WORK 8 INSTITUI��O DE PAGAMENT;29408213;29.408.213/0001-39;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+915;YAW IP S.A.;37911077;37.911.077/0001-23;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N/A
+916;Z1 IP LTDA.;35810871;35.810.871/0001-55;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+917;ZEMA CFI S/A;05351887;05.351.887/0001-86;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+918;ZERO IP;26264220;26.264.220/0001-16;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+919;ZIMPLER BRASIL IP LTDA.;44704839;44.704.839/0001-86;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+920;Z-ON SCD S.A.;52586293;52.586.293/0001-34;Sociedade de Cr�dito Direto;Sim;Indireta;Facultativa;Provedor de Conta Transacional;N�o;N�o
+
+Lista de institui��es em processo de ades�o ao Pix
+ ;Nome Reduzido;ISPB;CNPJ;Tipo de Institui��o;Autorizada pelo BCB;Tipo de Participa��o no SPI;Tipo de Participa��o no Pix;Modalidade de Participa��o no Pix;Status da ades�o
+1;BFC SCD S.A.;59396084;59.396.084/0001-77;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;Ativo em opera��o restrita
+2;BIT SCD S.A.;58367961;58.367.961/0001-19;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;Aguardando In�cio da Etapa de Opera��o Restrita
+3;BOKU NETWORK BRASIL IP;07115294;07.115.294/0001-46;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;Etapa Homologat�ria
+4;BULLLA IP S.A.;;08.422.119/0001-64;Institui��o de Pagamento;Sim;;Obrigat�ria;Provedor de Conta Transacional;Etapa Homologat�ria
+5;CACTVS IP S.A.;39696395;39.696.395/0001-44;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Etapa Homologat�ria
+6;CEOPAG IP;33440218;33.440.218/0001-16;Institui��o de Pagamento;N�o;Indireta;Facultativa;Provedor de Conta Transacional;Ativo em opera��o restrita
+7;CONTA SIMPLES SCD S.A.;;53.720.128/0001-96;Sociedade de Cr�dito Direto;Sim;;Facultativa;Provedor de Conta Transacional;Etapa Homologat�ria
+8;COOPCRECE;92825397;92.825.397/0001-79;Cooperativa de Cr�dito;Sim;Direta;Facultativa;Provedor de Conta Transacional;Etapa Homologat�ria
+9;DELEND IP LTDA.;;51.982.600/0001-33;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Conclu�da
+10;FEATBANK IP LTDA;44663846;44.663.846/0001-87;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Etapa Homologat�ria
+11;FINVEST DTVM;36266751;36.266.751/0001-00;Sociedade Distribuidora de TVM;Sim;Direta;Facultativa;Provedor de Conta Transacional;Etapa Homologat�ria
+12;GALACTICO INSTITUICAO DE PAGAM;;23.558.980/0001-48;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;;Facultativa;Provedor de Conta Transacional;Aguardando In�cio da Etapa de Opera��o Restrita
+13;LB PAY IP LTDA;52833288;52.833.288/0001-89;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Ativo em opera��o restrita
+14;MASTERBARTER;39715262;39.715.262/0001-78;Institui��o de Pagamento n�o sujeita � autoriza��o pelo BCB;N�o;Indireta;Facultativa;Provedor de Conta Transacional;Ativo em opera��o restrita
+15;MT IP S.A.;50871921;50.871.921/0001-06;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Aguardando In�cio da Etapa de Opera��o Restrita
+16;NIXFIN SCD;44921281;44.921.281/0001-90;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;Etapa Homologat�ria
+17;PAN FINAN;02682287;02.682.287/0001-02;Sociedade de Cr�dito, Financiamento e Investimento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;Etapa Homologat�ria
+18;RENDIMENTOPAY IP S.A;13776742;13.776.742/0001-55;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;Etapa Homologat�ria
+19;SQUID SCD S.A.;56198117;56.198.117/0001-86;Sociedade de Cr�dito Direto;Sim;Indireta;Facultativa;Provedor de Conta Transacional;Etapa Homologat�ria
+20;STRADA PAY IP LTDA.;10314753;10.314.753/0001-25;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;Etapa Homologat�ria
+21;SUDACRED SCD S.A.;20251847;20.251.847/0001-56;Sociedade de Cr�dito Direto;Sim;Direta;Facultativa;Provedor de Conta Transacional;Etapa Homologat�ria
+22;VISA CONECTA IP LTDA.;;57.164.291/0001-70;Institui��o de Pagamento;Sim;;Facultativa;Iniciador;Etapa Homologat�ria
+23;WISE BRASIL IP LTDA.;40571694;40.571.694/0001-31;Institui��o de Pagamento;Sim;Indireta;Facultativa;Provedor de Conta Transacional;Aguardando In�cio da Etapa de Opera��o Restrita
+24;WNT CAPITAL DTVM;45854066;45.854.066/0001-87;Sociedade Distribuidora de TVM;Sim;Direta;Facultativa;Provedor de Conta Transacional;Aguardando In�cio da Etapa de Opera��o Restrita
+25;WX IP LTDA.;57824223;57.824.223/0001-90;Institui��o de Pagamento;Sim;Direta;Facultativa;Provedor de Conta Transacional;Aguardando In�cio da Etapa de Opera��o Restrita

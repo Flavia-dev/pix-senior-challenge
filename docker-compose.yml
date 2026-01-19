@@ -1,8 +1,21 @@
-version: '3.8'
 services:
-  app:
+  pix-service:
     build: .
+    container_name: pix-service
     ports:
       - "3000:3000"
     env_file:
-      - .env.example
+      - .env
+    volumes:
+      - .:/app
+      - /app/node_modules
+
+  pix-tests:
+    build: .
+    container_name: pix-tests
+    command: npm test
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+      - /app/node_modules
